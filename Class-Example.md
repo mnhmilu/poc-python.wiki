@@ -118,3 +118,45 @@ print(my_car.year)  # Output: 2022
 # Call the methods of the instance
 my_car.start_engine()  # Output: Engine started.
 my_car.stop_engine()  # Output: Engine stopped.
+
+---
+
+Test
+
+To test the code, you can create a separate Python script and write test cases to verify the behavior of the `Car` class and its methods. Here's an example of how you can test the code:
+
+```python
+class Car:
+    def __init__(self, make, model, year):
+        self.make = make
+        self.model = model
+        self.year = year
+
+    def start_engine(self):
+        print("Engine started.")
+
+    def stop_engine(self):
+        print("Engine stopped.")
+
+
+# Test Case 1: Create an instance of Car and check attribute values
+my_car = Car("Toyota", "Camry", 2022)
+assert my_car.make == "Toyota"
+assert my_car.model == "Camry"
+assert my_car.year == 2022
+
+# Test Case 2: Call the start_engine method and check the output
+my_car.start_engine()  # Output: Engine started. (printed to the console)
+
+# Test Case 3: Call the stop_engine method and check the output
+my_car.stop_engine()  # Output: Engine stopped. (printed to the console)
+```
+
+In this example, we create test cases using assertions to verify that the code behaves as expected. Here's what each test case does:
+
+1. **Test Case 1**: We create an instance of the `Car` class and check if the attribute values `make`, `model`, and `year` are set correctly.
+2. **Test Case 2**: We call the `start_engine` method of the `my_car` instance and expect the output `"Engine started."` to be printed to the console.
+3. **Test Case 3**: We call the `stop_engine` method of the `my_car` instance and expect the output `"Engine stopped."` to be printed to the console.
+
+To run the test cases, save the code in a Python file (e.g., `car_test.py`) and execute it. If there are no assertion errors, it means that the test cases passed and the code behaves as expected. Any assertion errors indicate that the code may not be functioning correctly.
+
